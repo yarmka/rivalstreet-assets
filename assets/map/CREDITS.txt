@@ -1,0 +1,6 @@
+"CCity Building Set 1" by Neberkenezer - CC BY 4.0
+https://sketchfab.com/3d-models/ccity-building-set-1-a2d5c7bfcc2148fb8994864c43dfcc97
+city_collision.tres is derived from this model (collision shape).
+"New York Buildings" by sumitmangela - CC BY 4.0
+https://sketchfab.com/3d-models/new-york-buildings-e7922fe0f7b14ed786f84529f9217dac
+License: http://creativecommons.org/licenses/by/4.0/
